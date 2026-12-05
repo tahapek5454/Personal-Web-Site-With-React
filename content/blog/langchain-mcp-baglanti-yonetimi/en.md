@@ -4,7 +4,7 @@ description: "MCPAdapter tools open a session per call; combine servers with MCP
 date: 2026-12-03
 topic: ai
 tags: [langchain, mcp, agents, fastmcp, python]
-draft: true
+draft: false
 ---
 
 Connecting to a single MCP server from a small script is pretty easy. Things start getting complicated in real projects. Our agent might be pulling tools from five different servers, one of them might still be on the old protocol, or our application might be answering hundreds of requests at the same time. **In this article we'll talk about these situations, and we'll see that connection management in `MCPAdapter` really comes down to two questions: how do we combine servers, and how long do we keep the connection open?**

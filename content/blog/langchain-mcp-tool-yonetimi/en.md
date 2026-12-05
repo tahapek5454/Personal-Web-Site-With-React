@@ -4,7 +4,7 @@ description: "MCP tool results become ToolMessages with content, artifact and er
 date: 2026-12-01
 topic: ai
 tags: [langchain, mcp, agents, tools, human-in-the-loop, python]
-draft: true
+draft: false
 ---
 
 Connecting to an MCP server and handing the tools to an agent is just the beginning. The questions I was really curious about start after a tool runs. When the server returns a screenshot, how does the model see it? When a structured JSON comes back, where does that data go? Does the agent crash if the server returns an error? And who approves a tool that deletes data before it runs? **In this article we look for answers to all of these, and we'll see that `MCPAdapter` actually does two jobs: it turns MCP results into LangChain's `ToolMessage` structure, and it carries what the server says about a tool to us as metadata.**

@@ -4,7 +4,7 @@ description: "MCPAdapter delegates auth to fastmcp.Client: pass a bearer token, 
 date: 2026-12-05
 topic: ai
 tags: [langchain, mcp, authentication, oauth, python]
-draft: true
+draft: false
 ---
 
 For an stdio server running on our own machine, authentication usually isn't a problem, because the server is already on our computer and runs as our user. Remote MCP servers are a different story. Whether it's GitHub, Sentry or an internal CRM, almost all of them want to know who we are. **The good news is that `MCPAdapter` doesn't ask us to learn anything new for authentication. It leaves the job entirely to FastMCP: we give the credential to a `fastmcp.Client`, and we give that client to the adapter.**

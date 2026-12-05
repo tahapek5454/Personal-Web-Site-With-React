@@ -4,7 +4,7 @@ description: "LangChain'de MCP sunucularına bearer token ve OAuth 2.1 ile nası
 date: 2026-12-05
 topic: ai
 tags: [langchain, mcp, authentication, oauth, python]
-draft: true
+draft: false
 ---
 
 Kendi makinemizde çalışan bir stdio sunucusu için kimlik doğrulama genelde bir sorun olmuyor, çünkü sunucu zaten bizim bilgisayarımızda ve bizim kullanıcımızla çalışıyor. Uzaktaki MCP sunucularında ise durum farklı. GitHub, Sentry ya da şirket içindeki bir CRM sistemi olsun, neredeyse hepsi kim olduğumuzu bilmek istiyor. **İşin güzel tarafı, `MCPAdapter` kimlik doğrulama için yeni bir şey öğrenmemizi istemiyor. Bu işi tamamen FastMCP'ye bırakıyor; biz kimlik bilgisini bir `fastmcp.Client`'a veriyoruz, istemciyi de adapter'a veriyoruz.**

@@ -4,7 +4,7 @@ description: "LangChain'de MCP bağlantı yaşam döngüsü, MCPConfig ve Client
 date: 2026-12-03
 topic: ai
 tags: [langchain, mcp, agents, fastmcp, python]
-draft: true
+draft: false
 ---
 
 Tek bir MCP sunucusuna küçük bir script'ten bağlanmak oldukça kolay. İşler gerçek projelerde karışmaya başlıyor. Agent'ımız beş farklı sunucudan tool alıyor olabilir, bu sunuculardan biri hâlâ eski protokolü kullanıyor olabilir ya da uygulamamız aynı anda yüzlerce isteğe cevap veriyor olabilir. **Bu yazıda bu durumları konuşacağız ve göreceğiz ki `MCPAdapter`'da bağlantı yönetimi aslında iki sorunun cevabından ibaret: sunucuları nasıl bir araya getiriyoruz ve bağlantıyı ne kadar süre açık tutuyoruz?**

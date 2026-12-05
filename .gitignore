@@ -44,3 +44,5 @@ next-env.d.ts
 
 # local writing prompts
 docs/blog-style-prompt.md
+
+.agents/

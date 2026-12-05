@@ -4,7 +4,7 @@ description: "LangChain'de MCP tool çıktıları, hatalar, annotation tabanlı 
 date: 2026-12-01
 topic: ai
 tags: [langchain, mcp, agents, tools, human-in-the-loop, python]
-draft: true
+draft: false
 ---
 
 Bir MCP sunucusuna bağlanıp tool'ları agent'a vermek işin sadece başlangıcı. Asıl merak ettiğim sorular tool çalıştıktan sonra başlıyor. Sunucu bir ekran görüntüsü döndürdüğünde model bunu nasıl görüyor? Yapılandırılmış bir JSON döndüğünde bu veri nereye gidiyor? Sunucu hata verirse agent çöküyor mu? Peki veri silen bir tool'u çalışmadan önce kim onaylıyor? **Bu yazıda tüm bu soruların cevabını arıyoruz ve göreceğiz ki `MCPAdapter` aslında iki iş yapıyor: MCP'den gelen sonuçları LangChain'in `ToolMessage` yapısına çeviriyor ve sunucunun tool hakkında verdiği bilgileri bize metadata olarak taşıyor.**
