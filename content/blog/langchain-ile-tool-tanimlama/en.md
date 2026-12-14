@@ -387,7 +387,7 @@ def get_weather(city: str, runtime: ToolRuntime) -> str:
     return f"It's always sunny in {city}!"
 ```
 
-This feature requires the tool to be called within a LangGraph execution context, so it's useful in streaming scenarios.
+This feature requires the tool to be called within a LangGraph execution context, so it's useful in streaming scenarios. We cover how to read these updates with the `custom` stream mode in the [LangChain streaming](/en/blog/langchain-ile-streaming-kullanimi) article.
 
 ## Tool return values
 
@@ -691,7 +691,7 @@ async with MCPAdapter(config) as adapter:
     tools = await adapter.list_tools()
 ```
 
-With MCP, we can reach resources such as databases, APIs, file systems and browsers without writing custom integration code.
+With MCP, we can reach resources such as databases, APIs, file systems and browsers without writing custom integration code. We go through installation and transport options in the [LangChain MCP tutorial](/en/blog/langchain-ile-mcp-kullanimi).
 
 ## Practical tips
 

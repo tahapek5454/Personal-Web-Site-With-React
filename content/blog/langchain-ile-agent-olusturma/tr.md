@@ -382,7 +382,7 @@ Agent, doğru soru değildir; **doğru problem için doğru soyutlamadır**. Bas
 
 LangChain agent'ı, modeli tek başına metin üreten bir sistem olmaktan çıkarıp görevleri tamamlayabilen bir çalışma birimine dönüştürür. `create_agent` ile model, araçlar, sistem promptu, state, response format ve middleware bir araya getirilerek bu yapı kurulur.
 
-Bir sonraki yazıda agent'ların daha derin detaylarına gireceğiz: tool tasarımı, middleware, hafıza, guardrails, subagent'lar ve insan onayı mekanizmaları. Bu yazıdaki temel yapıyı kavradıysanız, agent'ların modern LLM uygulamalarının merkezinde neden yer aldığını çok daha net göreceksiniz. Bir sonraki yazıda görüşmek üzere.
+Bir sonraki yazıda agent'ların daha derin detaylarına gireceğiz: tool tasarımı, middleware, hafıza, guardrails, subagent'lar ve insan onayı mekanizmaları. Bu yazıdaki temel yapıyı kavradıysanız, agent'ların modern LLM uygulamalarının merkezinde neden yer aldığını çok daha net göreceksiniz. Agent'a araç kazandırmayı [LangChain'de tool tanımlama](/blog/langchain-ile-tool-tanimlama) yazısında, adımlarını canlı izlemeyi ise [LangChain streaming](/blog/langchain-ile-streaming-kullanimi) yazısında bulabilirsiniz. Bir sonraki yazıda görüşmek üzere.
 
 ## Kaynaklar
 

@@ -387,7 +387,7 @@ def get_weather(city: str, runtime: ToolRuntime) -> str:
     return f"It's always sunny in {city}!"
 ```
 
-Bu özellik, tool'un LangGraph execution context'i içinde çağrılmasını gerektirdiği için streaming senaryolarında işe yarar.
+Bu özellik, tool'un LangGraph execution context'i içinde çağrılmasını gerektirdiği için streaming senaryolarında işe yarar. Bu güncellemeleri `custom` stream moduyla nasıl okuyacağımızı [LangChain streaming](/blog/langchain-ile-streaming-kullanimi) yazısında anlatıyoruz.
 
 ## Tool dönüş değerleri
 
@@ -691,7 +691,7 @@ async with MCPAdapter(config) as adapter:
     tools = await adapter.list_tools()
 ```
 
-MCP sayesinde veritabanları, API'ler, dosya sistemleri ve tarayıcılar gibi kaynaklara özel entegrasyon kodu yazmadan erişebiliriz.
+MCP sayesinde veritabanları, API'ler, dosya sistemleri ve tarayıcılar gibi kaynaklara özel entegrasyon kodu yazmadan erişebiliriz. Kurulum ve transport seçeneklerini [LangChain MCP kullanımı](/blog/langchain-ile-mcp-kullanimi) yazısında ayrıntılı olarak ele alıyoruz.
 
 ## Pratik öneriler
 

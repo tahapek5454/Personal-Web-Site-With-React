@@ -382,7 +382,7 @@ An agent isn't the right question; it's **the right abstraction for the right pr
 
 A LangChain agent turns a model from a system that only generates text into a unit of work that can complete tasks. With `create_agent`, the model, tools, system prompt, state, response format, and middleware come together to build this structure.
 
-In the next article, we'll go deeper into agents: tool design, middleware, memory, guardrails, subagents, and human approval mechanisms. If you've grasped the basic structure in this article, you'll see much more clearly why agents sit at the center of modern LLM applications. See you in the next article.
+In the next article, we'll go deeper into agents: tool design, middleware, memory, guardrails, subagents, and human approval mechanisms. If you've grasped the basic structure in this article, you'll see much more clearly why agents sit at the center of modern LLM applications. You can find how to give an agent its tools in [defining LangChain tools](/en/blog/langchain-ile-tool-tanimlama), and how to follow its steps live in [LangChain streaming](/en/blog/langchain-ile-streaming-kullanimi). See you in the next article.
 
 ## Resources
 
